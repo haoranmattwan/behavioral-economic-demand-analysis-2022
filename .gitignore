@@ -1,143 +1,36 @@
-# Research data -------------------------------------------------------------
-# Keep analysis code and documentation public; keep raw and derived data local.
-/Data/
-/Raw Data/
-/Stata/dataset/
-*.csv
-*.tsv
-*.tab
-*.dta
-*.sav
-*.por
-*.sas7bdat
-*.parquet
-*.feather
-*.rds
-*.RDS
-*.rda
-*.RData
-*.xlsx
-*.xls
+# Only the research materials listed below are shared.
+*
+!/.gitignore
+!/CITATION.cff
+!/LICENSE
+!/README.md
+!/renv.lock
 
-# Private drafts and internal review material -------------------------------
-/Manuscript/
-/Drafts/
-/drafts/
-/Private/
-/private/
-* draft.*
-*_draft.*
-*-draft.*
-*submission*.docx
-*submission*.pdf
+!/Analysis/
+!/Analysis/Analysis.R
 
-# Correspondence ------------------------------------------------------------
-/Correspondence/
-/correspondence/
-/Email/
-/Emails/
-/email/
-/emails/
-*.eml
-*.msg
+!/Analysis/Stata/
+!/Analysis/Stata/Model-Mean.do
+!/Analysis/Stata/Model-Subject-Phase1.do
+!/Analysis/Stata/Model-Subject-Phase2.do
+!/Analysis/Stata/Model-Subject-Phase3.do
+!/Analysis/Stata/Model-Subject-Phase4.do
 
-# Qualtrics projects and exports --------------------------------------------
-/Qualtrics/
-/qualtrics/
-*.qsf
-*Qualtrics*
-*qualtrics*
+!/Figures/
+!/Figures/Figure-01-Apparatus.afdesign
+!/Figures/Figure-01-Apparatus.pdf
+!/Figures/Figure-02-Phase1-Food-Demand.pdf
+!/Figures/Figure-03-Phase2-Social-Demand.pdf
+!/Figures/Figure-04-Phase3-Concurrent-Demand.pdf
+!/Figures/Figure-05-Food-Demand-Comparison.pdf
 
-# Literature and reference libraries ---------------------------------------
-/Reference/
-/References/
-/Literature/
-/literature/
-*.bib.bak
-*.enw
-*.nbib
-*.ris
+!/Presentation/
 
-# Receipts, invoices, and administrative records ---------------------------
-/Receipts/
-/receipts/
-/Invoices/
-/invoices/
-*receipt*
-*Receipt*
-*invoice*
-*Invoice*
+!/Presentation/ABAI 2019/
+!/Presentation/ABAI 2019/Abstract.docx
+!/Presentation/ABAI 2019/Poster.pdf
+!/Presentation/ABAI 2019/Poster.pptx
 
-# Python caches and local environments -------------------------------------
-__pycache__/
-*.py[cod]
-*.pyd
-.ipynb_checkpoints/
-.venv/
-venv/
-env/
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-.coverage
-htmlcov/
-
-# R caches and local environments ------------------------------------------
-.Rhistory
-.RData
-.Ruserdata
-.Rproj.user/
-renv/library/
-renv/staging/
-
-# Quarto, Jupyter, and temporary caches ------------------------------------
-.quarto/
-*_cache/
-cache/
-.cache/
-/tmp/
-*.nbconvert.ipynb
-*.knit.md
-*.utf8.md
-
-# Generated analysis outputs ------------------------------------------------
-/Analysis/*.html
-/Analysis/*_files/
-/Kirkman Within Session Analysis/*.html
-/Stata/output/
-/Table/
-/output/
-/outputs/
-/results/
-*.aux
-*.bbl
-*.blg
-*.fdb_latexmk
-*.fls
-*.lof
-*.lot
-*.out
-*.synctex.gz
-*.toc
-
-# Stata generated files -----------------------------------------------------
-*.log
-*.smcl
-
-# Office, editor, and operating-system artifacts ---------------------------
-~$*
-.DS_Store
-._*
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-
-
-# Other --------------------------------------------------------------------
-/Kirkman Within Session Analysis/
-/Kirkman et al., 2022.pdf
-/Poster/
-/RawCode.Rmd
-/prism/
+!/Presentation/ABAI Stockholm 2019/
+!/Presentation/ABAI Stockholm 2019/Abstract.docx
+!/Presentation/ABAI Stockholm 2019/Presentation.pdf
